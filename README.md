@@ -7,8 +7,8 @@ A complete, robust, and RESTful Backend API designed for managing a School/Learn
 ## 👥 Group Information
 *Please replace this section with your group details:*
 - **Project Title:** School Management System Backend
-- **Member 1:Basit Ul Ebad Qureshi (FA23-BSE-026)
-- **Member 2:Ayeshanoor(FA23-BSE-025)
+- **Member 1: Basit Ul Ebad Qureshi (FA23-BSE-026)
+- **Member 2: Ayeshanoor(FA23-BSE-025)
 
 ---
 
