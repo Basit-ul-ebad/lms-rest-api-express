@@ -15,6 +15,17 @@ const homeworkSchema = mongoose.Schema(
             required: true,
         },
         dueDate: { type: Date, required: true },
+        submissions: [
+            {
+                studentId: {
+                    type: mongoose.Schema.Types.ObjectId,
+                    ref: "Student",
+                    required: true,
+                },
+                content: { type: String, required: true },
+                submittedAt: { type: Date, default: Date.now }
+            }
+        ]
     },
     { timestamps: true }
 );

@@ -12,6 +12,7 @@ const attendanceRoutes = require("./routes/attendanceRoutes");
 const homeworkRoutes = require("./routes/homeworkRoutes");
 const quizRoutes = require("./routes/quizRoutes");
 const announcementRoutes = require("./routes/announcementRoutes");
+const userRoutes = require("./routes/userRoutes");
 
 // Initialize app
 const app = express();
@@ -28,6 +29,7 @@ app.use("/api/attendance", attendanceRoutes);
 app.use("/api/homework", homeworkRoutes);
 app.use("/api/quizzes", quizRoutes);
 app.use("/api/announcement", announcementRoutes);
+app.use("/api/users", userRoutes);
 
 // Base Route
 app.get("/", (req, res) => {
