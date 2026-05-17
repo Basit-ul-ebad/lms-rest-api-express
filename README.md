@@ -84,3 +84,9 @@ All endpoints are prefixed with `/api`. Most data modification endpoints require
 
 ## 📝 License
 This project was developed for educational purposes. Feel free to fork and utilize as a boilerplate for your next Express REST API.
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Basit_Ul_Ebad-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/basit-ul-ebad-qureshi-10a62a293/)
+[![Email](https://img.shields.io/badge/Email-basit.ul.ibad@gmail.com-red?style=flat&logo=gmail)](mailto:basit.ul.ibad@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B92_333_3874758-green?style=flat&logo=whatsapp)](tel:+923333874758)
