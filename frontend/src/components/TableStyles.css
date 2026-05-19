@@ -1,6 +1,6 @@
 .list-container {
   padding: 32px;
-  animation: fadeIn 0.4s ease forwards;
+  animation: fadeIn 0.3s ease forwards;
 }
 
 .list-header {
@@ -15,9 +15,7 @@
 .list-header h3 {
   font-size: 1.5rem;
   font-weight: 700;
-  background: linear-gradient(to right, #818cf8, #f472b6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--text-primary); /* Clean solid text color */
 }
 
 .table-responsive {
@@ -36,20 +34,20 @@
   font-weight: 600;
   color: var(--text-secondary);
   border-bottom: 2px solid var(--border);
-  font-size: 0.95rem;
+  font-size: 0.9rem;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .data-table td {
   padding: 16px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid var(--border); /* Standard light grey table row borders */
   color: var(--text-primary);
-  font-size: 1rem;
+  font-size: 0.95rem;
 }
 
 .data-table tr:hover td {
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--surface-hover); /* Slate grey highlight on hover */
 }
 
 .student-name-cell {
@@ -62,7 +60,7 @@
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: var(--primary); /* Pure solid indigo background */
   color: white;
   display: flex;
   align-items: center;

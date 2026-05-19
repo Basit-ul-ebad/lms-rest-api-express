@@ -12,10 +12,11 @@
 }
 
 .stat-icon {
-  font-size: 2.5rem;
-  background: rgba(255, 255, 255, 0.05);
-  width: 70px;
-  height: 70px;
+  font-size: 2.2rem;
+  background: var(--surface-hover); /* Light grey solid background circle */
+  color: var(--primary);
+  width: 64px;
+  height: 64px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -23,15 +24,16 @@
 }
 
 .stat-info h3 {
-  font-size: 1rem;
+  font-size: 0.9rem;
   color: var(--text-secondary);
   font-weight: 500;
   margin-bottom: 4px;
 }
 
 .stat-number {
-  font-size: 2rem;
-  font-weight: bold;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .dashboard-content {
@@ -42,9 +44,10 @@
 
 .recent-section h3, .quick-actions h3 {
   margin-bottom: 20px;
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   padding-bottom: 12px;
   border-bottom: 1px solid var(--border);
+  color: var(--text-primary);
 }
 
 .announcement-list {
@@ -53,7 +56,7 @@
 
 .announcement-item {
   padding: 16px 0;
-  border-bottom: 1px solid rgba(255,255,255,0.05);
+  border-bottom: 1px solid var(--border); /* Clean solid border instead of white opacity */
 }
 
 .announcement-item:last-child {
@@ -61,7 +64,7 @@
 }
 
 .announcement-item h4 {
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   margin-bottom: 6px;
   color: var(--text-primary);
 }
@@ -75,7 +78,7 @@
 .announcement-item .date {
   font-size: 0.8rem;
   color: var(--primary);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .action-buttons {
